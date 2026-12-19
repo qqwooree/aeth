@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "sequence": 1797719578,
+  "generated": "2026-12-19T22:32:58Z",
+  "launcher": {
+    "version": "1.1.0",
+    "notes": "Online catalog: new plug-ins and updates arrive without reinstalling Aeth.",
+    "homepage": "https://qqwooree.github.io/aeth/",
+    "packages": {
+      "mac": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r11/Aeth-1.1.0-macOS.pkg",
+        "sha256": "39f25e4d9bbe6a3bae37fe5109942da230d1c1cd0ad4c3d3e8122eac104634f3",
+        "size": 6423392
+      },
+      "win": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r11/Aeth-1.1.0-Windows-Setup.exe",
+        "sha256": "964f6b246c799b5714882bf574a60861aa9bad5e901e3398dff0261b8fa790f6",
+        "size": 4176527
+      }
+    }
+  },
+  "plugins": [
+    {
+      "id": "retake",
+      "name": "Retake",
+      "version": "1.1.0",
+      "category": "Vocal",
+      "released": "2026-12-19",
+      "tagline": "Vocal stutter: I-I-I-I'm, locked to your tempo.",
+      "tagline_ru": "Вокальный статтер: I-I-I-I'm точно в темп бита.",
+      "description": "Capture a vocal straight from your DAW, pick a word and Retake repeats its start in time with your beat. Fade in, ping-pong pan, chorus, phone and backverb. Drag the result back into your playlist.",
+      "changelog": "New light design, factory presets, bypass, level control.",
+      "formats": [
+        "VST3",
+        "AU",
+        "App"
+      ],
+      "packages": {
+        "mac": {
+          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Retake-1.1.0-mac.zip",
+          "sha256": "8194c84b820aa77d1df9d02b43b0c2d0c5f514641496eac5d335c9f058201179",
+          "size": 13269116
+        },
+        "win": {
+          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Retake-1.1.0-win.zip",
+          "sha256": "df9eb8d2edaf5ec32c280306b172df607b61efabdcad95ee000c1d29de89be1b",
+          "size": 5806568
+        }
+      },
+      "thumb": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r11/retake-thumb.jpg",
+        "sha256": "1c19e5e5093a20d81be3f1719ec17fc367f777773e84a7a7c01176cdfff490f1",
+        "size": 49937
+      }
+    },
+    {
+      "id": "inhale",
+      "name": "Inhale",
+      "version": "1.1.0",
+      "category": "Vocal",
+      "released": "2026-12-19",
+      "tagline": "Reverse reverb riser that breathes into the word.",
+      "tagline_ru": "Перевёрнутый реверб, который «вдыхает» прямо в слово.",
+      "description": "A reversed reverb swell that ends exactly on the first syllable. Length synced to the tempo, size, tone, width, tremolo and low cut. Works on instruments too.",
+      "changelog": "New light design, factory presets, bypass, adjustable low cut.",
+      "formats": [
+        "VST3",
+        "AU",
+        "App"
+      ],
+      "packages": {
+        "mac": {
+          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Inhale-1.1.0-mac.zip",
+          "sha256": "7fc6f3d7dcaa78b02f15f6e924ac8ce249514a23800bbec4a27dc7651d39e264",
+          "size": 13233730
+        },
+        "win": {
+          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Inhale-1.1.0-win.zip",
+          "sha256": "aafd0a47a66868e3e4cbc9ace376c6ee167861c4c59b7cf6126be122fe1d5d4c",
+          "size": 5796001
+        }
+      },
+      "thumb": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r11/inhale-thumb.jpg",
+        "sha256": "79d8900d30fbc7f14181f2a4a05e6d0d0a9db6e0d67e0f8b8adfb1a10ab4c69e",
+        "size": 47986
+      }
+    }
+  ]
+}
