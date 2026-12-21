@@ -1,21 +1,22 @@
 {
   "schema": 1,
-  "sequence": 1797719578,
-  "generated": "2026-12-19T22:32:58Z",
+  "sequence": 1797889929,
+  "generated": "2026-12-21T21:52:09Z",
   "launcher": {
-    "version": "1.1.0",
-    "notes": "Online catalog: new plug-ins and updates arrive without reinstalling Aeth.",
+    "version": "1.2.0",
+    "notes": "New dark design, launch animation, Russian interface.",
     "homepage": "https://qqwooree.github.io/aeth/",
+    "notes_ru": "Новый тёмный дизайн, анимация запуска и интерфейс на русском.",
     "packages": {
       "mac": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r11/Aeth-1.1.0-macOS.pkg",
-        "sha256": "39f25e4d9bbe6a3bae37fe5109942da230d1c1cd0ad4c3d3e8122eac104634f3",
-        "size": 6423392
+        "url": "https://github.com/qqwooree/aeth/releases/download/r12/Aeth-1.2.0-macOS.pkg",
+        "sha256": "d47002c1d959f9ff0e2bbbf255e5295c4970c12a8b80fceb4b3bdf5b7c88f555",
+        "size": 7161483
       },
       "win": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r11/Aeth-1.1.0-Windows-Setup.exe",
-        "sha256": "964f6b246c799b5714882bf574a60861aa9bad5e901e3398dff0261b8fa790f6",
-        "size": 4176527
+        "url": "https://github.com/qqwooree/aeth/releases/download/r12/Aeth-1.2.0-Windows-Setup.exe",
+        "sha256": "6cd7783a3a4c81b7f802b93a35c6489354cbbe73a467bcab7aa19a8f32864c07",
+        "size": 4423730
       }
     }
   },
@@ -35,22 +36,30 @@
         "AU",
         "App"
       ],
+      "category_ru": "Вокальный плагин",
+      "description_ru": "Статтер «I-I-I-I’m» ровно в темп бита: записал фразу, выбрал слово — Retake повторит его начало. Хорус, телефон, реверб и 6 пресетов.",
+      "changelog_ru": "Новый светлый дизайн, заводские пресеты, обход (bypass) и громкость повторов.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Retake-1.1.0-mac.zip",
-          "sha256": "8194c84b820aa77d1df9d02b43b0c2d0c5f514641496eac5d335c9f058201179",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r12/Retake-1.1.0-mac.zip",
+          "sha256": "08135fe7769f5565a29decd292336d23eaf43edba0392aaa1def4479b9697a84",
           "size": 13269116
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Retake-1.1.0-win.zip",
-          "sha256": "df9eb8d2edaf5ec32c280306b172df607b61efabdcad95ee000c1d29de89be1b",
-          "size": 5806568
+          "url": "https://github.com/qqwooree/aeth/releases/download/r12/Retake-1.1.0-win.zip",
+          "sha256": "ea6029367f9bb235c348ef94a5556b27525ab3d73c8478b834f9d644b24fddf3",
+          "size": 5806480
         }
       },
       "thumb": {
         "url": "https://github.com/qqwooree/aeth/releases/download/r11/retake-thumb.jpg",
         "sha256": "1c19e5e5093a20d81be3f1719ec17fc367f777773e84a7a7c01176cdfff490f1",
         "size": 49937
+      },
+      "art": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r12/retake-art.jpg",
+        "sha256": "84d8652de1cd445c01587ead9f7df3e783da7aa4de83df0a18182ce930d6f0ae",
+        "size": 29584
       }
     },
     {
@@ -68,22 +77,30 @@
         "AU",
         "App"
       ],
+      "category_ru": "Вокальный плагин",
+      "description_ru": "Перевёрнутый реверб, который «вдыхает» прямо в слово и заканчивается точно на нём. Длина в тактах, тремоло в темп, работает и на инструментах.",
+      "changelog_ru": "Новый светлый дизайн, заводские пресеты, обход (bypass) и настраиваемый срез низов.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Inhale-1.1.0-mac.zip",
-          "sha256": "7fc6f3d7dcaa78b02f15f6e924ac8ce249514a23800bbec4a27dc7651d39e264",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r12/Inhale-1.1.0-mac.zip",
+          "sha256": "5f9cb8248247a7462a1da97dab5ccda072cbcfec65ef75564531f3ab6c9dbc67",
           "size": 13233730
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r11/Inhale-1.1.0-win.zip",
-          "sha256": "aafd0a47a66868e3e4cbc9ace376c6ee167861c4c59b7cf6126be122fe1d5d4c",
-          "size": 5796001
+          "url": "https://github.com/qqwooree/aeth/releases/download/r12/Inhale-1.1.0-win.zip",
+          "sha256": "a4f86d3527df39b10f4d86f1c86dca5715384e25e0ee96155a6161cc046a4b87",
+          "size": 5795998
         }
       },
       "thumb": {
         "url": "https://github.com/qqwooree/aeth/releases/download/r11/inhale-thumb.jpg",
         "sha256": "79d8900d30fbc7f14181f2a4a05e6d0d0a9db6e0d67e0f8b8adfb1a10ab4c69e",
         "size": 47986
+      },
+      "art": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r12/inhale-art.jpg",
+        "sha256": "bc4938d69289d7a1e0c652e237688b92d719597014048775019d356c55024e50",
+        "size": 43417
       }
     }
   ]
