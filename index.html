@@ -137,6 +137,12 @@
     .window { width:148%; max-width:none; border-radius:12px 12px 0 0; margin-left:0; } .hero { padding-right:0; } .hero .text { padding-right:var(--gut); }
     .info { padding:22px 20px 24px; }
   }
+  /* an odd last card takes the whole row: picture on the left, words on the right */
+  @media (min-width:821px) {
+    .card:last-child:nth-child(odd) { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+    .card:last-child:nth-child(odd) .art { border-bottom:0; border-right:1.5px solid var(--soft); }
+    .card:last-child:nth-child(odd) .info { align-self:center; padding-inline:clamp(28px,4vw,56px); }
+  }
   .author { display:inline-flex; align-items:center; gap:14px; margin-top:34px; color:#555857; text-decoration:none; font-size:16px; line-height:1.45; }
   .author svg { width:22px; height:22px; flex:none; transition:transform .5s cubic-bezier(.2,.8,.2,1); }
   .author b { color:#141514; font-weight:600; border-bottom:1px solid #a9aeab; transition:border-color .3s; }
