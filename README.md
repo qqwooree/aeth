@@ -13,3 +13,4 @@ Install Aeth, press **Install** on a plug-in, open your DAW. New plug-ins and up
 Установи Aeth, нажми **Install** на плагине, открой DAW. Новые плагины и обновления появятся в Aeth сами.
 
 `catalog.json` here is signed (`catalog.json.sig`, Ed25519); Aeth refuses anything that does not verify.
+
