@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "sequence": 1798058971,
-  "generated": "2026-12-23T20:49:31Z",
+  "sequence": 1798065845,
+  "generated": "2026-12-23T22:44:05Z",
   "launcher": {
-    "version": "1.4.0",
-    "notes": "Follow the author on Telegram: the link is at the bottom left.",
+    "version": "1.4.1",
+    "notes": "New pictures of the plug-ins. The picture of a new plug-in no longer stays empty.",
     "homepage": "https://qqwooree.github.io/aeth/",
-    "notes_ru": "Автор теперь на связи в Telegram: ссылка внизу слева.",
+    "notes_ru": "Новые картинки плагинов. У новинок картинка больше не остаётся пустой.",
     "author": "qqwooree",
     "author_url": "https://t.me/qqwooree",
     "packages": {
       "mac": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r21/Aeth-1.4.0-macOS.pkg",
-        "sha256": "c5c7177539dfcddcb7662ab9aa949f325cb05ee86f9127e2a9bbe035d0f9e4a3",
-        "size": 7005366
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/Aeth-1.4.1-macOS.pkg",
+        "sha256": "69439e049b11199dde1937a0d85cd3dc3c524c90413302d656421a0a8fe16f6e",
+        "size": 7005870
       },
       "win": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r21/Aeth-1.4.0-Windows-Setup.exe",
-        "sha256": "fd4b7b3a5255f8a9484b802040a1b46475e8d1fc59fd4bd53980764a1c9fdb2a",
-        "size": 4390423
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/Aeth-1.4.1-Windows-Setup.exe",
+        "sha256": "e25eb4cb35fce7909e0d2c07c9dc77b9d3778fb032b0e969611c782212313b9d",
+        "size": 4391018
       }
     }
   },
@@ -26,13 +26,13 @@
     {
       "id": "intake",
       "name": "Intake",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Beats",
-      "released": "2026-12-22",
-      "tagline": "A beat by link, with its key, detune and tempo.",
-      "tagline_ru": "Бит по ссылке, сразу в тон.",
+      "released": "2026-12-23",
+      "tagline": "The key, detune and tempo of your beat.",
+      "tagline_ru": "Тональность, детюн и темп бита.",
       "description": "Paste a YouTube link and Intake downloads the beat, finds its key, detune in cents and tempo, and tells you what to set in your autotune. Check it by ear, remove the detune in one click and drag the beat into your playlist. Files from your computer work too.",
-      "changelog": "First version.",
+      "changelog": "Finds the key more reliably. When two keys are close, it names the one note to listen for. Tries again by itself when a download breaks off.",
       "formats": [
         "VST3",
         "AU",
@@ -40,28 +40,28 @@
       ],
       "category_ru": "Инструмент для битов",
       "description_ru": "Вставь ссылку на YouTube: Intake скачает бит, найдёт тональность, детюн в центах и темп и подскажет, что выставить в автотюне. Проверь на слух, убери детюн одним кликом и тащи бит в плейлист. Файлы с компьютера тоже подходят.",
-      "changelog_ru": "Первая версия.",
+      "changelog_ru": "Тональность определяется заметно точнее. Если две тональности похожи, плагин называет одну ноту, по которой их различить. При обрыве скачивания сам пробует ещё раз.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Intake-1.0.0-mac.zip",
-          "sha256": "2afbd20505e27bea1b9a08b24bee8aaff27509808b0f751f5d5bf954f488a746",
-          "size": 15465686
+          "url": "https://github.com/qqwooree/aeth/releases/download/r23/Intake-1.0.1-mac.zip",
+          "sha256": "5bb1787a071954e785c8cee19bfe21d3956b70ff8421d103042cf70fb33ac7f8",
+          "size": 15491243
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Intake-1.0.0-win.zip",
-          "sha256": "bc8f0e62673b5d035ee3ad88c02f69f54c86722e4e5e84ecbb9e267c1f5768d3",
-          "size": 6733999
+          "url": "https://github.com/qqwooree/aeth/releases/download/r23/Intake-1.0.1-win.zip",
+          "sha256": "f7e7823094ce90dbb8675c78de2c100fd0f8cadc9cabe100991a02c088cdd81e",
+          "size": 6736004
         }
       },
       "thumb": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r21/intake-thumb.jpg",
-        "sha256": "1d3aefdc205f4ffa363981757743893ba8b15a0528521ce2f467ed7dfc5f78fe",
-        "size": 42102
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/intake-thumb.jpg",
+        "sha256": "e7e8ba96f0d72fc556edea228d8b70e393e4d9098cdd8f4463260d5b6948293f",
+        "size": 41773
       },
       "art": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r21/intake-art.jpg",
-        "sha256": "1a54829be69e260ea28a8f54259bd20e85e10de63162532f5b52f947ac4859ca",
-        "size": 68864
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/intake-art.jpg",
+        "sha256": "34bbec70ae31bbc6072a470c60fdcc98c2c768b94545e406eff822b216d4a2d2",
+        "size": 68699
       }
     },
     {
@@ -70,9 +70,9 @@
       "version": "1.2.0",
       "category": "Vocal",
       "released": "2026-12-22",
-      "tagline": "Vocal stutter: I-I-I-I'm, locked to your tempo.",
-      "tagline_ru": "Повторы вокала точно в темп.",
-      "description": "Capture a vocal straight from your DAW, pick a word and Retake repeats its start in time with your beat. Fade in, ping-pong pan, chorus, phone and backverb. Drag the result back into your playlist.",
+      "tagline": "Vocal stutter, locked to your tempo.",
+      "tagline_ru": "Статтер на вокале точно в темп.",
+      "description": "Capture a vocal straight from your DAW, pick a word and Retake repeats its start in time with your beat. Six ready-made styles, a second voice, a phone effect and reverse reverb. Drag the result back into your playlist.",
       "changelog": "New window that tells you what to press: four steps, clickable words, styles that play at once. The clip comes with the bar to put it on.",
       "formats": [
         "VST3",
@@ -80,29 +80,29 @@
         "App"
       ],
       "category_ru": "Вокальный плагин",
-      "description_ru": "Статтер «I-I-I-I’m» ровно в темп бита: записал фразу, выбрал слово — Retake повторит его начало. Хорус, телефон, реверб и 6 пресетов.",
+      "description_ru": "Записал фразу, выбрал слово, и Retake повторит его начало ровно в темп бита. Шесть готовых стилей, второй голос, эффект телефона и обратный реверб.",
       "changelog_ru": "Новое окно само подсказывает, что нажимать: четыре шага, слова выбираются кликом, стили сразу звучат. К клипу плагин подскажет такт, куда его положить.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Retake-1.2.0-mac.zip",
-          "sha256": "018b22c6d2881441494157e5f0461ff4f56e2e0eb732e9b3b055dd52a138b1c0",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r23/Retake-1.2.0-mac.zip",
+          "sha256": "ae24da3b594a7c15b3fc94164a5d872fe3f6531b5e6d02989f635fbc5e1984c1",
           "size": 14693359
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Retake-1.2.0-win.zip",
-          "sha256": "248478aa23ad8786daa679c2ed55bf2c1fc20f4fa1b615fe77ee86a45f966ff4",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r23/Retake-1.2.0-win.zip",
+          "sha256": "60372b21e8b92974907afbd53ffb25d71390992121dcf169bb83167fdd32cc1c",
           "size": 6317227
         }
       },
       "thumb": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r11/retake-thumb.jpg",
-        "sha256": "1c19e5e5093a20d81be3f1719ec17fc367f777773e84a7a7c01176cdfff490f1",
-        "size": 49937
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/retake-thumb.jpg",
+        "sha256": "228e1716e270704270279f26649ba9b27b37f873ecd42a2ec6fbd1b3b262a8bf",
+        "size": 39846
       },
       "art": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r12/retake-art.jpg",
-        "sha256": "84d8652de1cd445c01587ead9f7df3e783da7aa4de83df0a18182ce930d6f0ae",
-        "size": 29584
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/retake-art.jpg",
+        "sha256": "683cde7c5f92a22b6e8b4e7c9459288d8ca50d431f3c60673151f973de41c8c3",
+        "size": 69019
       }
     },
     {
@@ -111,9 +111,9 @@
       "version": "1.2.0",
       "category": "Vocal",
       "released": "2026-12-22",
-      "tagline": "Reverse reverb riser that breathes into the word.",
-      "tagline_ru": "Реверб, который вдыхает в слово.",
-      "description": "A reversed reverb swell that ends exactly on the first syllable. Length synced to the tempo, size, tone, width, tremolo and low cut. Works on instruments too.",
+      "tagline": "Reverse reverb before the word.",
+      "tagline_ru": "Обратный реверб перед словом.",
+      "description": "A reversed reverb that swells and ends exactly where the word begins. Length synced to the tempo, size, tone, width, pulse and low cut. Works on instruments too.",
       "changelog": "New window that tells you what to press: four steps, clickable words, styles that play at once. The clip comes with the bar to put it on.",
       "formats": [
         "VST3",
@@ -121,29 +121,29 @@
         "App"
       ],
       "category_ru": "Вокальный плагин",
-      "description_ru": "Перевёрнутый реверб, который «вдыхает» прямо в слово и заканчивается точно на нём. Длина в тактах, тремоло в темп, работает и на инструментах.",
+      "description_ru": "Звук нарастает и заканчивается ровно там, где начинается слово. Длина в тактах, пульсация в темп, шесть готовых стилей. Работает и на инструментах.",
       "changelog_ru": "Новое окно само подсказывает, что нажимать: четыре шага, слова выбираются кликом, стили сразу звучат. К клипу плагин подскажет такт, куда его положить.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Inhale-1.2.0-mac.zip",
-          "sha256": "897f9ce1712d2803e23574ba4e3a0b979a780a036d55f9ae9a440461c0ea3a65",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r23/Inhale-1.2.0-mac.zip",
+          "sha256": "8736601845e530da46a225f085b6c403adc78ab84370559edc4884eff34a6990",
           "size": 14655232
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Inhale-1.2.0-win.zip",
-          "sha256": "9f5f595db92c06a5512409607c8687ad464f4802505bd72de2561629392a3094",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r23/Inhale-1.2.0-win.zip",
+          "sha256": "734cbf6d7d9235910af102009dcb12f4cd2be060ec38b1793db8a6c9983d6030",
           "size": 6299128
         }
       },
       "thumb": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r11/inhale-thumb.jpg",
-        "sha256": "79d8900d30fbc7f14181f2a4a05e6d0d0a9db6e0d67e0f8b8adfb1a10ab4c69e",
-        "size": 47986
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/inhale-thumb.jpg",
+        "sha256": "a13c585e492cb2d0b9d51b0b3d596a9c6469a89fbf03f05890d9da06209d41ec",
+        "size": 40089
       },
       "art": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r12/inhale-art.jpg",
-        "sha256": "bc4938d69289d7a1e0c652e237688b92d719597014048775019d356c55024e50",
-        "size": 43417
+        "url": "https://github.com/qqwooree/aeth/releases/download/r23/inhale-art.jpg",
+        "sha256": "9655e46c2f2c082283213ed4793a1bc75e2f74519253cd403808b5b9dbd526fe",
+        "size": 71150
       }
     }
   ]
