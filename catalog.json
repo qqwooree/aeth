@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 1798054176,
-  "generated": "2026-12-23T19:29:36Z",
+  "sequence": 1798058971,
+  "generated": "2026-12-23T20:49:31Z",
   "launcher": {
     "version": "1.4.0",
     "notes": "Follow the author on Telegram: the link is at the bottom left.",
@@ -11,18 +11,59 @@
     "author_url": "https://t.me/qqwooree",
     "packages": {
       "mac": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r20/Aeth-1.4.0-macOS.pkg",
+        "url": "https://github.com/qqwooree/aeth/releases/download/r21/Aeth-1.4.0-macOS.pkg",
         "sha256": "c5c7177539dfcddcb7662ab9aa949f325cb05ee86f9127e2a9bbe035d0f9e4a3",
         "size": 7005366
       },
       "win": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r20/Aeth-1.4.0-Windows-Setup.exe",
+        "url": "https://github.com/qqwooree/aeth/releases/download/r21/Aeth-1.4.0-Windows-Setup.exe",
         "sha256": "fd4b7b3a5255f8a9484b802040a1b46475e8d1fc59fd4bd53980764a1c9fdb2a",
         "size": 4390423
       }
     }
   },
   "plugins": [
+    {
+      "id": "intake",
+      "name": "Intake",
+      "version": "1.0.0",
+      "category": "Beats",
+      "released": "2026-12-22",
+      "tagline": "A beat by link, with its key, detune and tempo.",
+      "tagline_ru": "Бит по ссылке, сразу в тон.",
+      "description": "Paste a YouTube link and Intake downloads the beat, finds its key, detune in cents and tempo, and tells you what to set in your autotune. Check it by ear, remove the detune in one click and drag the beat into your playlist. Files from your computer work too.",
+      "changelog": "First version.",
+      "formats": [
+        "VST3",
+        "AU",
+        "App"
+      ],
+      "category_ru": "Инструмент для битов",
+      "description_ru": "Вставь ссылку на YouTube: Intake скачает бит, найдёт тональность, детюн в центах и темп и подскажет, что выставить в автотюне. Проверь на слух, убери детюн одним кликом и тащи бит в плейлист. Файлы с компьютера тоже подходят.",
+      "changelog_ru": "Первая версия.",
+      "packages": {
+        "mac": {
+          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Intake-1.0.0-mac.zip",
+          "sha256": "2afbd20505e27bea1b9a08b24bee8aaff27509808b0f751f5d5bf954f488a746",
+          "size": 15465686
+        },
+        "win": {
+          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Intake-1.0.0-win.zip",
+          "sha256": "bc8f0e62673b5d035ee3ad88c02f69f54c86722e4e5e84ecbb9e267c1f5768d3",
+          "size": 6733999
+        }
+      },
+      "thumb": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r21/intake-thumb.jpg",
+        "sha256": "1d3aefdc205f4ffa363981757743893ba8b15a0528521ce2f467ed7dfc5f78fe",
+        "size": 42102
+      },
+      "art": {
+        "url": "https://github.com/qqwooree/aeth/releases/download/r21/intake-art.jpg",
+        "sha256": "1a54829be69e260ea28a8f54259bd20e85e10de63162532f5b52f947ac4859ca",
+        "size": 68864
+      }
+    },
     {
       "id": "retake",
       "name": "Retake",
@@ -43,12 +84,12 @@
       "changelog_ru": "Новое окно само подсказывает, что нажимать: четыре шага, слова выбираются кликом, стили сразу звучат. К клипу плагин подскажет такт, куда его положить.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Retake-1.2.0-mac.zip",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Retake-1.2.0-mac.zip",
           "sha256": "018b22c6d2881441494157e5f0461ff4f56e2e0eb732e9b3b055dd52a138b1c0",
           "size": 14693359
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Retake-1.2.0-win.zip",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Retake-1.2.0-win.zip",
           "sha256": "248478aa23ad8786daa679c2ed55bf2c1fc20f4fa1b615fe77ee86a45f966ff4",
           "size": 6317227
         }
@@ -84,12 +125,12 @@
       "changelog_ru": "Новое окно само подсказывает, что нажимать: четыре шага, слова выбираются кликом, стили сразу звучат. К клипу плагин подскажет такт, куда его положить.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Inhale-1.2.0-mac.zip",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Inhale-1.2.0-mac.zip",
           "sha256": "897f9ce1712d2803e23574ba4e3a0b979a780a036d55f9ae9a440461c0ea3a65",
           "size": 14655232
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Inhale-1.2.0-win.zip",
+          "url": "https://github.com/qqwooree/aeth/releases/download/r21/Inhale-1.2.0-win.zip",
           "sha256": "9f5f595db92c06a5512409607c8687ad464f4802505bd72de2561629392a3094",
           "size": 6299128
         }
