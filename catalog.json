@@ -1,22 +1,24 @@
 {
   "schema": 1,
-  "sequence": 1797965188,
-  "generated": "2026-12-22T18:46:28Z",
+  "sequence": 1798046737,
+  "generated": "2026-12-23T17:25:37Z",
   "launcher": {
-    "version": "1.3.1",
-    "notes": "New light design, living plug-in cards and smooth motion everywhere.",
+    "version": "1.4.0",
+    "notes": "Follow the author on Telegram: the link is at the bottom left.",
     "homepage": "https://qqwooree.github.io/aeth/",
-    "notes_ru": "Новый светлый дизайн, живые карточки плагинов и плавная анимация.",
+    "notes_ru": "Автор теперь на связи в Telegram: ссылка внизу слева.",
+    "author": "qqwooree",
+    "author_url": "https://t.me/qqwooree",
     "packages": {
       "mac": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r15/Aeth-1.3.1-macOS.pkg",
-        "sha256": "94a00da9e0e469403c1fdd5557b0e00fe9a34b9e3aa1fb2275caf528641594c4",
-        "size": 7044498
+        "url": "https://github.com/qqwooree/aeth/releases/download/r19/Aeth-1.4.0-macOS.pkg",
+        "sha256": "c5c7177539dfcddcb7662ab9aa949f325cb05ee86f9127e2a9bbe035d0f9e4a3",
+        "size": 7005366
       },
       "win": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r15/Aeth-1.3.1-Windows-Setup.exe",
-        "sha256": "dcc020f37a39d764ffa2da0e92cd82840f3dea29afd91503ffe4aaa2ac9938fc",
-        "size": 4388689
+        "url": "https://github.com/qqwooree/aeth/releases/download/r19/Aeth-1.4.0-Windows-Setup.exe",
+        "sha256": "fd4b7b3a5255f8a9484b802040a1b46475e8d1fc59fd4bd53980764a1c9fdb2a",
+        "size": 4390423
       }
     }
   },
