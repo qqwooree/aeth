@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 1798046737,
-  "generated": "2026-12-23T17:25:37Z",
+  "sequence": 1798054176,
+  "generated": "2026-12-23T19:29:36Z",
   "launcher": {
     "version": "1.4.0",
     "notes": "Follow the author on Telegram: the link is at the bottom left.",
@@ -11,12 +11,12 @@
     "author_url": "https://t.me/qqwooree",
     "packages": {
       "mac": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r19/Aeth-1.4.0-macOS.pkg",
+        "url": "https://github.com/qqwooree/aeth/releases/download/r20/Aeth-1.4.0-macOS.pkg",
         "sha256": "c5c7177539dfcddcb7662ab9aa949f325cb05ee86f9127e2a9bbe035d0f9e4a3",
         "size": 7005366
       },
       "win": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r19/Aeth-1.4.0-Windows-Setup.exe",
+        "url": "https://github.com/qqwooree/aeth/releases/download/r20/Aeth-1.4.0-Windows-Setup.exe",
         "sha256": "fd4b7b3a5255f8a9484b802040a1b46475e8d1fc59fd4bd53980764a1c9fdb2a",
         "size": 4390423
       }
@@ -26,13 +26,13 @@
     {
       "id": "retake",
       "name": "Retake",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "Vocal",
-      "released": "2026-12-19",
+      "released": "2026-12-22",
       "tagline": "Vocal stutter: I-I-I-I'm, locked to your tempo.",
       "tagline_ru": "Повторы вокала точно в темп.",
       "description": "Capture a vocal straight from your DAW, pick a word and Retake repeats its start in time with your beat. Fade in, ping-pong pan, chorus, phone and backverb. Drag the result back into your playlist.",
-      "changelog": "New light design, factory presets, bypass, level control.",
+      "changelog": "New window that tells you what to press: four steps, clickable words, styles that play at once. The clip comes with the bar to put it on.",
       "formats": [
         "VST3",
         "AU",
@@ -40,17 +40,17 @@
       ],
       "category_ru": "Вокальный плагин",
       "description_ru": "Статтер «I-I-I-I’m» ровно в темп бита: записал фразу, выбрал слово — Retake повторит его начало. Хорус, телефон, реверб и 6 пресетов.",
-      "changelog_ru": "Новый светлый дизайн, заводские пресеты, обход (bypass) и громкость повторов.",
+      "changelog_ru": "Новое окно само подсказывает, что нажимать: четыре шага, слова выбираются кликом, стили сразу звучат. К клипу плагин подскажет такт, куда его положить.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r15/Retake-1.1.0-mac.zip",
-          "sha256": "d03b47846c010435c84ac44f7e4b43d32d8da02389d2d2ebcc6b0fbafac4940f",
-          "size": 13269116
+          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Retake-1.2.0-mac.zip",
+          "sha256": "018b22c6d2881441494157e5f0461ff4f56e2e0eb732e9b3b055dd52a138b1c0",
+          "size": 14693359
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r15/Retake-1.1.0-win.zip",
-          "sha256": "f9e1d56c77c263b818df01752c05e500d616466d71cd53508d4b02f3a4a83a45",
-          "size": 5806566
+          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Retake-1.2.0-win.zip",
+          "sha256": "248478aa23ad8786daa679c2ed55bf2c1fc20f4fa1b615fe77ee86a45f966ff4",
+          "size": 6317227
         }
       },
       "thumb": {
@@ -67,13 +67,13 @@
     {
       "id": "inhale",
       "name": "Inhale",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "Vocal",
-      "released": "2026-12-19",
+      "released": "2026-12-22",
       "tagline": "Reverse reverb riser that breathes into the word.",
       "tagline_ru": "Реверб, который вдыхает в слово.",
       "description": "A reversed reverb swell that ends exactly on the first syllable. Length synced to the tempo, size, tone, width, tremolo and low cut. Works on instruments too.",
-      "changelog": "New light design, factory presets, bypass, adjustable low cut.",
+      "changelog": "New window that tells you what to press: four steps, clickable words, styles that play at once. The clip comes with the bar to put it on.",
       "formats": [
         "VST3",
         "AU",
@@ -81,17 +81,17 @@
       ],
       "category_ru": "Вокальный плагин",
       "description_ru": "Перевёрнутый реверб, который «вдыхает» прямо в слово и заканчивается точно на нём. Длина в тактах, тремоло в темп, работает и на инструментах.",
-      "changelog_ru": "Новый светлый дизайн, заводские пресеты, обход (bypass) и настраиваемый срез низов.",
+      "changelog_ru": "Новое окно само подсказывает, что нажимать: четыре шага, слова выбираются кликом, стили сразу звучат. К клипу плагин подскажет такт, куда его положить.",
       "packages": {
         "mac": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r15/Inhale-1.1.0-mac.zip",
-          "sha256": "153d21a61c2264c9a8cb21924ae36134f7eb165a9daf2c2cb40c5a499ea6a1bc",
-          "size": 13233730
+          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Inhale-1.2.0-mac.zip",
+          "sha256": "897f9ce1712d2803e23574ba4e3a0b979a780a036d55f9ae9a440461c0ea3a65",
+          "size": 14655232
         },
         "win": {
-          "url": "https://github.com/qqwooree/aeth/releases/download/r15/Inhale-1.1.0-win.zip",
-          "sha256": "9f451e6fcf3de4a5ec1270fed2339a77fb915820fe9276a7872ab43363330b04",
-          "size": 5796001
+          "url": "https://github.com/qqwooree/aeth/releases/download/r20/Inhale-1.2.0-win.zip",
+          "sha256": "9f5f595db92c06a5512409607c8687ad464f4802505bd72de2561629392a3094",
+          "size": 6299128
         }
       },
       "thumb": {
