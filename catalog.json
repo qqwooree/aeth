@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "sequence": 1798065845,
-  "generated": "2026-12-23T22:44:05Z",
+  "sequence": 1798639187,
+  "generated": "2026-12-30T13:59:47Z",
   "launcher": {
-    "version": "1.4.1",
-    "notes": "New pictures of the plug-ins. The picture of a new plug-in no longer stays empty.",
+    "version": "1.5.0",
+    "notes": "News on top of the library. Updates no longer break when FL Studio is open.",
     "homepage": "https://qqwooree.github.io/aeth/",
-    "notes_ru": "Новые картинки плагинов. У новинок картинка больше не остаётся пустой.",
+    "notes_ru": "Новости видно прямо в лаунчере, и обновление больше не ломает плагины.",
     "author": "qqwooree",
     "author_url": "https://t.me/qqwooree",
     "packages": {
       "mac": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r23/Aeth-1.4.1-macOS.pkg",
-        "sha256": "69439e049b11199dde1937a0d85cd3dc3c524c90413302d656421a0a8fe16f6e",
-        "size": 7005870
+        "url": "https://github.com/qqwooree/aeth/releases/download/r36/Aeth-1.5.0-macOS.pkg",
+        "sha256": "1180d2a25c38206c7bf0ec1484f5f3f7964bff7ea3a19544cc6e68459cfb5512",
+        "size": 7042044
       },
       "win": {
-        "url": "https://github.com/qqwooree/aeth/releases/download/r23/Aeth-1.4.1-Windows-Setup.exe",
-        "sha256": "e25eb4cb35fce7909e0d2c07c9dc77b9d3778fb032b0e969611c782212313b9d",
-        "size": 4391018
+        "url": "https://github.com/qqwooree/aeth/releases/download/r36/Aeth-1.5.0-Windows-Setup.exe",
+        "sha256": "674e391835b6d4be73333357de24cc11cf7214e3ae280edaaf3a55f807a34242",
+        "size": 4401833
       }
     }
   },
@@ -145,6 +145,32 @@
         "sha256": "9655e46c2f2c082283213ed4793a1bc75e2f74519253cd403808b5b9dbd526fe",
         "size": 71150
       }
+    }
+  ],
+  "news": [
+    {
+      "id": "aeth-1-5",
+      "date": "2026-12-30",
+      "title": "News, right inside Aeth",
+      "title_ru": "Новости теперь в лаунчере",
+      "text": "New plug-ins, updates and what is coming next will show up here. If FL Studio is open during an update, Aeth now asks you to close it and the old version keeps working.",
+      "text_ru": "Здесь видно, какой плагин вышел и что обновилось. И ещё: если забыл закрыть FL Studio, обновление больше не сломает плагин.",
+      "button": "Telegram",
+      "url": "https://t.me/qqwooree"
+    }
+  ],
+  "soon": [
+    {
+      "title": "A new plug-in",
+      "title_ru": "Новый плагин",
+      "text": "In the works. The news will be in Telegram.",
+      "text_ru": "Уже в работе. Анонс будет в Telegram."
+    },
+    {
+      "title": "And more",
+      "title_ru": "Твоя идея",
+      "text": "Ideas are welcome in Telegram.",
+      "text_ru": "Напиши в Telegram, какой плагин нужен."
     }
   ]
 }
